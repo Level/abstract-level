@@ -885,6 +885,7 @@ test('rangeOptions', function (t) {
 })
 
 require('./self/deferred-queue-test')
+require('./self/deferred-async-context-test')
 require('./self/errors-test')
 require('./self/defer-test')
 require('./self/attach-resource-test')
