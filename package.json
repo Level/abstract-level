@@ -5,6 +5,9 @@
   "license": "MIT",
   "main": "index.js",
   "types": "./index.d.ts",
+  "browser": {
+    "async_hooks": false
+  },
   "scripts": {
     "test": "eslint && hallmark && (nyc -s node test/self.js | tap-arc) && nyc report",
     "test-pessimistic": "node test/self.js | tap-arc -pv",
